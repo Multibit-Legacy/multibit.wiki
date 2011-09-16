@@ -1,0 +1,1 @@
+Would want to keep track of the last block the wallet has seen in the info files / new wallet format files for efficiency.
