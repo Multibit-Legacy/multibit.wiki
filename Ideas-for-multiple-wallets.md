@@ -10,10 +10,10 @@ Clicking this gives a list of all your wallets, each displaying:
 
 Clicking the radio button switches which wallet is the 'active wallet'.   This is the wallet whose balance is shown at the top and the wallet to which the receive/send/transactions refer to,
 
-The 'Wallet: <name of wallet>' would change to 'Active wallet <a  combo box with the wallet filename in>'
+The 'Wallet: _name of wallet_' would change to 'Active wallet _a combo box with the wallet filename in_'
 
 
 ### Implementation details
-MultiBitService/the corresponding bitcoin classes would need to be improved to handle add/ delete wallet listeners properly.   This would also be the time to fix having to reinstantiate MultiBitService when switching wallets, which restarts the PeerGroup and is inefficient.
+MultiBitService and the corresponding bitcoin classes would need to be improved to handle add/ delete wallet listeners properly.   This would also be the time to fix having to reinstantiate MultiBitService when switching wallets, which restarts the PeerGroup and is inefficient.
 
-There are also required changes to the [storage of wallets](Ideas for Wallet Storage).
+There are also required changes to the [storage of wallets](wiki/Ideas for Wallet Storage).
