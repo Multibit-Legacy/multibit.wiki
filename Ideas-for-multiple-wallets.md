@@ -17,3 +17,5 @@ The 'Wallet: _name of wallet_' would change to 'Active wallet _a combo box with 
 MultiBitService and the corresponding bitcoin classes would need to be improved to handle add/ delete wallet listeners properly.   This would also be the time to fix having to reinstantiate MultiBitService when switching wallets, which restarts the PeerGroup and is inefficient.
 
 There are also required changes to the [storage of wallets](wiki/Ideas for Wallet Storage).
+
+Here are some ideas for coping for when [there are two instances of MultiBit running](wiki/Ideas for when there are two instances of MultiBit running).
