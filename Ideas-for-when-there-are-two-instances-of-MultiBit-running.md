@@ -11,6 +11,8 @@ These files would contain:
 * date time of last key created
 * bitcoin address of last private key created.   NOT the private key itself.
 
+We should use Java 6 and the random access file for writing/ locking as its behaviour is better than Java 5 and plain streams.
+
 These would be used as follows:
 
 * user wants to create a private key, clicks on 'Create new' on receiving bitcoin page.
