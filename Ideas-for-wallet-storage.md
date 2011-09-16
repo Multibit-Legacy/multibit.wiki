@@ -12,4 +12,4 @@ We traverse the XML in code (i.e. no automatic XMl -> object conversion) and the
 
 We put a wallet version in the XML.
 
-We can also add the information that is going into the [info files](wiki/Wallet info files).
+We can also add the information that is currently going into the [info files](wiki/Wallet info files) and can eliminate them.
