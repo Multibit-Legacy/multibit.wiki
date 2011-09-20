@@ -4,6 +4,8 @@ Provide installers on the github download site as follows:
 * Installer for Linux machines.
 * Application bundle to drag into Applications folder for Mac
 
+
+
 Technical:
 
 * Add into the maven build the generation of an IzPack installer.
