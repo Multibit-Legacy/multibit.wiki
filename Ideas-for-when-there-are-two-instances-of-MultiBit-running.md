@@ -18,11 +18,14 @@ We should use Java 6 and the random access file for writing/ locking as its beha
 
 These would be used as follows:
 
-* user wants to create a private key, clicks on 'Create new' on receiving bitcoin page.
+User wants to create a private key, clicks on 'Create new' on receiving bitcoin page.
 
 1 Code looks to see if locking file exists.
+
 2 Creates it if not, adds a constant indicating the JVM
+
 3 Creates a private key, (does all the usual stuff) and puts address and creation date in file
+
 4 Saves file
 
 This file is deleted by ExitAction and by a shutdown hook when this copy of bitcoin closes
@@ -34,7 +37,9 @@ This will stop there being multiple new private keys in different versions of th
 Also, when sending addresses are stored, the process should be:
 
 1 load up file again from storage to see if new sending addresses have been created
+
 2 add current sending addresses
+
 3 write
 
 that way sending addresses created in one copy of MultiBit will propagate to the other and not get overwritten.
