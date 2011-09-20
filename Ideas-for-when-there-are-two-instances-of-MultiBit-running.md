@@ -1,5 +1,7 @@
 It will be quite a common use case for people to have 2 instances of multibit running.   This enables the user to drag and drop between two screens.
 
+(We could diasable this if we want to with a switch in the izPack installer to only have one JVM instance)
+
 There needs to be careful coordination of the file writing with regards to the creation of private keys, especially with a move to 'My Wallets' where transactions are going into muliple wallets.
 
 I propose we add explicit locking files as follows:
