@@ -2,7 +2,7 @@ Welcome to the MultiBit wiki!
 
 Proposed feature list for MultiBit 0.2.0.
 
-* [Better support for multiple wallets](wiki/Ideas for Multiple Wallets).
+* [Support for multiple wallets](wiki/Supporting multiple wallets).
 
 * [Provide installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
 
