@@ -4,6 +4,8 @@ Proposed feature list for MultiBit 0.2.0.
 
 * [Better support for multiple wallets](wiki/Ideas for Multiple Wallets).
 
+* [Provide installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
+
 * [Improved cut and paste](wiki/Improved cut and paste).
 
 * [Increase number of languages](wiki/Language support).
