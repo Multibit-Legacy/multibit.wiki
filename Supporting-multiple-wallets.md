@@ -3,6 +3,7 @@ Replace the 'Open Wallets...' on the task bar with 'My Wallets'
 Clicking this gives a list of all your wallets, each displaying:
 
 * a radio button indicating the active wallet
+* a wallet nick name ???
 * the wallet file name
 * a wallet description
 * the current wallent balance
