@@ -9,6 +9,7 @@ I propose we add explicit locking files as follows:
 Locking filename : _name of wallet minus .wallet_.manage
 
 These files would contain:
+
 * id for the JVM instance that is managing the creation of private keys
 * date time of last key created
 * bitcoin address of last private key created.   NOT the private key itself.
