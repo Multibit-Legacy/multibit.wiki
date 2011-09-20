@@ -11,7 +11,7 @@ Clicking this gives a list of all your wallets, each displaying:
 
 Clicking the radio button switches which wallet is the 'active wallet'.   This is the wallet whose balance is shown at the top and the wallet to which the receive/send/transactions refer to,
 
-The 'Wallet: _name of wallet_' would change to 'Active wallet _a combo box with the wallet filename in_'
+The 'Wallet: _name of wallet_' would change to 'Active wallet _a combo box with the wallet filename in_' (or the nick name ???)
 
 
 ### Implementation details
