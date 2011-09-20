@@ -1,6 +1,6 @@
 Welcome to the MultiBit wiki!
 
-[Proposed feature list for MultiBit 0.2.0](wiki/MultiBit 0.2.0 Feature List).
+Proposed feature list for MultiBit 0.2.0.
 
 * [Better support for multiple wallets](wiki/Ideas for Multiple Wallets).
 
@@ -9,6 +9,7 @@ Welcome to the MultiBit wiki!
 * [Increase number of languages](wiki/Language support).
 
 * [Technical/ build improvements](wiki/The MultiBit build).
+
 
 
 
