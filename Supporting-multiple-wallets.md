@@ -6,7 +6,7 @@ Clicking this gives a list of all your wallets, each displaying:
 * a wallet nick name ???
 * the wallet file name
 * a wallet description
-* the current wallent balance
+* the wallet's balance
 * a second line indicating the most recent transaction with: date, description, credit/ debit, amount
 
 Clicking the radio button switches which wallet is the 'active wallet'.   This is the wallet whose balance is shown at the top and the wallet to which the receive/send/transactions refer to,
