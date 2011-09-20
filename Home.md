@@ -15,7 +15,7 @@ Proposed feature list for MultiBit 0.2.0.
 
 
 
-Implementation ideas for future development:
+Implementation ideas for future development (will not go into MultiBit 0.2.0):
 
 * [Ability to replay blocks to wallets](wiki/Ideas for block replay to wallets).
 
