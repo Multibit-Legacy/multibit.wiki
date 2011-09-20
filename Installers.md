@@ -5,6 +5,7 @@ Provide installers on the github download site as follows:
 * Application bundle to drag into Applications folder for Mac
 
 Technical:
+
 * Add into the maven build the generation of an IzPack installer.
 * Use this generic installer directly for Linux.
 * Pack it into an Windows exe using JSmooth.
