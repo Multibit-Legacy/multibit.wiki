@@ -11,4 +11,4 @@ Technical:
 * Add into the maven build the generation of an IzPack installer.
 * Use this generic installer directly for Linux.
 * Pack it into an Windows exe using JSmooth.
-* Create an application bundle using izpack2app on the executable jar produced in the build.
+* For Mac : Create an application bundle using izpack2app on the executable jar produced in the build.
