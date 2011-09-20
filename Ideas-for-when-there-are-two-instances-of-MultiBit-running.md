@@ -22,11 +22,11 @@ User wants to create a private key, clicks on 'Create new' on receiving bitcoin 
 
 1 Code looks to see if locking file exists.
 
-2 Creates it if not, adds a constant indicating the JVM
+2 Creates it if not, adds a constant indicating the JVM, saves file.   Now has manage lock.
 
 3 Creates a private key, (does all the usual stuff) and puts address and creation date in file
 
-4 Saves file
+4 Saves file again with key details.
 
 This file is deleted by ExitAction and by a shutdown hook when this copy of bitcoin closes
 
@@ -44,4 +44,4 @@ Also, when sending addresses are stored, the process should be:
 
 that way sending addresses created in one copy of MultiBit will propagate to the other and not get overwritten.
 
-Because both versions of the same wallet are hooked up the incoming bitcoin datastream we dont have to worry too much about merging the transaction data.
+Because both versions of the same wallet are hooked up the incoming bitcoin datastream we dont have to worry too much about merging the transaction data as long as we keep track in the wallet of the last block seen.
