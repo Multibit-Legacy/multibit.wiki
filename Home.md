@@ -16,6 +16,8 @@ Proposed feature list for MultiBit 0.2.0.
 
 * PERHAPS [Bind Bitcoin URIs to multibit in the OS/ browser](wiki/Bitcoin URI binding)
 
+* PERHAPS [Put Jim's demo iSight scanner in as an experimental add on, switched on in multibit.properties] (wiki / Experimental features)
+
 
 
 
