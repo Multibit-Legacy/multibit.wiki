@@ -12,6 +12,8 @@ Proposed feature list for MultiBit 0.2.0.
 
 * [Technical/ build improvements](wiki/The MultiBit build).
 
+* PERHAPS [Bind Bitcoin URIs to multibit in the OS/ browser](wiki/Bitcoin URI binding)
+
 
 
 
