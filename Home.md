@@ -14,6 +14,8 @@ Proposed feature list for MultiBit 0.2.0.
 
 * [Technical/ build improvements](wiki/The MultiBit build).
 
+* [Remove/reduce code duplication](http://sonar.bitcoinj.org/drilldown/measures/95?metric=duplicated_lines).
+
 * PERHAPS [Bind Bitcoin URIs to multibit in the OS/ browser](wiki/Bitcoin URI binding)
 
 * PERHAPS [Put Jim's demo iSight scanner in as an experimental add on, switched on in multibit.properties] (wiki/Experimental features)
