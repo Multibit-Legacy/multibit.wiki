@@ -31,3 +31,5 @@ Implementation ideas for future development (will not go into MultiBit 0.2.0):
 
 * [Wallet encryption](wiki/Ideas for wallet encryption).
 
+* [Add cross-rate to present in dollars/ euros] (wiki/ Cross-rates)
+
