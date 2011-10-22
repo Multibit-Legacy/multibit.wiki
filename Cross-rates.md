@@ -1,8 +1,7 @@
 
 
 
-
-Idea from bitciontalk:
+Idea from bitcointalk:
 
 brandondayton:
 Don't know if this has been suggested before, but it'd be a great feature to see bitcoin value in dollars right in the client.
