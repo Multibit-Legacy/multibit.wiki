@@ -1,5 +1,3 @@
-Good idea Andreas on bitcoin URI clicking. 
-Do not know how to do it but would be very useful. 
+Gary has started a branch to work so that when you click on a bitcoin link in a browser MultiBit opens on the send page and parses the link.
 
-> Can you perhaps register "bitcoin:" to the URL handlers of the OSes
-> and/or Browsers? So that we can click on Bitcoin URLs.
+https://github.com/jim618/multibit/tree/protocol-handler
