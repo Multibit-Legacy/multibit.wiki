@@ -1,16 +1,3 @@
-## Feature list for MultiBit 0.2.x.
-
-MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and has the following features:
-
-* [Support for multiple wallets](wiki/Supporting multiple wallets).
-
-* [Installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
-
-* [Improved cut and paste](wiki/Improved cut and paste).
-
-* [Increased number of languages](wiki/Language support).
-
-* [Technical/ build improvements](wiki/The MultiBit build).
 
 ## Proposed Feature list for MultiBit 0.3.x.
 
@@ -29,6 +16,20 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 * [Build improvements](wiki/ 0.3.x build improvements)
 
 * [Remove/reduce code duplication](http://sonar.bitcoinj.org/drilldown/measures/95?metric=duplicated_lines).
+
+## Feature list for MultiBit 0.2.x.
+
+MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and has the following features:
+
+* [Support for multiple wallets](wiki/Supporting multiple wallets).
+
+* [Installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
+
+* [Improved cut and paste](wiki/Improved cut and paste).
+
+* [Increased number of languages](wiki/Language support).
+
+* [Technical/ build improvements](wiki/The MultiBit build).
 
 ## Implementation ideas for future development (not currently scheduled for development):
 
