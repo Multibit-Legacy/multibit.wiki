@@ -16,6 +16,8 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 
 * [Build improvements](wiki/ 0.3.x build improvements)
 
+* EXPERIMENTAL [Add support for bluetooth/ Wifi](wiki/Bluetooth and Wifi)
+
 ## Feature list for MultiBit 0.2.x.
 
 MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and has the following features:
