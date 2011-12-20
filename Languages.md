@@ -6,7 +6,7 @@ As of 20 Dec 2011 we are missing:
 
 * Japanese (may have a translator)
 * Thai (being worked on)
-* Traditional Chinese (Taiwan)
+* Traditional Chinese - Taiwan
 * Indonesian
 * Korean
 * Polish
