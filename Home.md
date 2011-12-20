@@ -1,4 +1,3 @@
-
 ## Proposed Feature list for MultiBit 0.3.x.
 
 MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2011Q1.   The proposed feature list is:
@@ -14,8 +13,6 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 * [Add support for sonic swatches](wiki/Sonic swatches)
 
 * [Build improvements](wiki/ 0.3.x build improvements)
-
-* [Remove/reduce code duplication](http://sonar.bitcoinj.org/drilldown/measures/95?metric=duplicated_lines).
 
 ## Feature list for MultiBit 0.2.x.
 
