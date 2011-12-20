@@ -16,7 +16,7 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 
 * [Build improvements](wiki/ 0.3.x build improvements)
 
-* [Add support for sonic swatches](wiki/Sonic swatches)
+* EXPERIMENTAL [Add support for sonic swatches](wiki/Sonic swatches)
 
 * EXPERIMENTAL [Add support for bluetooth/ Wifi](wiki/Bluetooth and Wifi)
 
