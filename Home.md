@@ -1,13 +1,14 @@
 ## Feature list for MultiBit 0.2.x.
 
 MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and has the following features:
+
 * [Support for multiple wallets](wiki/Supporting multiple wallets).
 
-* [Provide installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
+* [Installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
 
 * [Improved cut and paste](wiki/Improved cut and paste).
 
-* [Increase number of languages](wiki/Language support).
+* [Increased number of languages](wiki/Language support).
 
 * [Technical/ build improvements](wiki/The MultiBit build).
 
