@@ -34,11 +34,5 @@ MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and 
 
 ## Implementation ideas for future development (not currently scheduled for development):
 
-* [Ability to replay blocks to wallets](wiki/Ideas for block replay to wallets).
-
-* [Import/ Export/ Deletion of private keys](wiki/Ideas for private key management).
-
-* [Wallet encryption](wiki/Ideas for wallet encryption).
-
 * [Add cross-rate to present in dollars/ euros] (wiki/ Cross-rates)
 
