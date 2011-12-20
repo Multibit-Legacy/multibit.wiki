@@ -1,6 +1,4 @@
-Welcome to the MultiBit wiki!
-
-Feature list for MultiBit 0.2.x.
+## Feature list for MultiBit 0.2.x.
 
 MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and has the following features:
 * [Support for multiple wallets](wiki/Supporting multiple wallets).
@@ -13,7 +11,7 @@ MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and 
 
 * [Technical/ build improvements](wiki/The MultiBit build).
 
-Proposed Feature list for MultiBit 0.3.x.
+## Proposed Feature list for MultiBit 0.3.x.
 
 MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2011Q1.   The proposed feature list is:
 
@@ -31,10 +29,7 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 
 * [Remove/reduce code duplication](http://sonar.bitcoinj.org/drilldown/measures/95?metric=duplicated_lines).
 
-
-
-
-Implementation ideas for future development (not currently scheduled for development):
+## Implementation ideas for future development (not currently scheduled for development):
 
 * [Ability to replay blocks to wallets](wiki/Ideas for block replay to wallets).
 
