@@ -1,6 +1,6 @@
 ## Proposed Feature list for MultiBit 0.3.x.
 
-MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2011Q1.   The proposed feature list is:
+MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2012Q1.   The proposed feature list is:
 
 * [Refresh User Interface](https://docs.google.com/document/d/1eJ-vKf6yc5tLuvzKPJDiSwKzHophVYXH0rPfhpIUzq8/edit?hl=en_GB)
 
