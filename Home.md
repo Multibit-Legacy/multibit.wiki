@@ -10,6 +10,8 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 
 * [Add export - and limited import - of private keys](wiki/Export and limited import of private keys)
 
+* [Add basic exchange support](wiki/Exchange support)
+
 * [Add support for sonic swatches](wiki/Sonic swatches)
 
 * [Build improvements](wiki/ 0.3.x build improvements)
