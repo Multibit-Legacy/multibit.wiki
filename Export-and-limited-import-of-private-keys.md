@@ -9,3 +9,5 @@ Add in the path name of the wallet ?? - might be more trouble than it is worth.
 
 
 Add in a magic text and a version number into the export text file.
+
+Private key formats:  Sipa, Hex, Base64 format
