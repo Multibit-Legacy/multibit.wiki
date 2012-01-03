@@ -6,7 +6,7 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 
 * [Increase language coverage](wiki/Languages)
 
-* [Provide protocol links so that you can click a link and get MultiBit to open](wiki/Bitcoin URI binding)
+* Done. [Provide protocol links so that you can click a link and get MultiBit to open](wiki/Bitcoin URI binding)
 
 * [Add password protection of private keys](wiki/Password protection of private keys)
 
