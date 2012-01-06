@@ -22,7 +22,7 @@ This is the proposed format of the MultiBit private key file formulated after di
 
 1) It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with small numbers of keys.   Freemoney suggested adding the 'createdAt' to the QR code / key swatch to enable automatic update of a MultiBit wallet.
 
-2) We currently need a 'createdAt' / 'first transaction date' so that we can replay the blocks in a similar manner to 'reset blockchain and transactions' to resurrect a wallet.   This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
+2) We currently need a 'createdAt' / 'first transaction date' so that we can replay the blocks in a similar manner to 'reset blockchain and transactions' to resurrect a wallet.  See: https://github.com/jim618/multibit/blob/master/src/main/java/org/multibit/action/ResetTransactionsSubmitAction.java . This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
 
 3) When saving the private key file have the default file name suggested to the user of "name of wallet file"."key" . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
 
