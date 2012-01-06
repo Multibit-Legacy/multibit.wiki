@@ -1,21 +1,22 @@
 **MultiBit keys file format**
+This is the format of the MultiBit keys file:
 
+> multiBit.keys,1                              
 
-multiBit.keys,1                              
+> firstTransactionDate, yyyy-MMM-dd HH:mm:ss   
 
-firstTransactionDate, yyyy-MMM-dd HH:mm:ss   
+> encrypted, false                             
 
-encrypted, false                             
+> "key to import 1"  
 
-"key to import 1"  
+> "key to import 2"
+>                            
+> "key to import 3"
 
-"key to import 2"
-                           
-"key to import 3"
+> ...
 
-...
+> "key to import n"
 
-"key to import n"
 
 
 
