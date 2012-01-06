@@ -1,8 +1,8 @@
-**MultiBit private keys file format, version 1**
+**MultiBit private key file format, version 1**
 
-This is the format of the MultiBit private keys file:
+This is the format of the MultiBit private key file:
 
-> multiBit.keys,1                              
+> multiBit.key,1                              
 
 > firstTransactionDate, yyyy-MMM-dd HH:mm:ss   
 
