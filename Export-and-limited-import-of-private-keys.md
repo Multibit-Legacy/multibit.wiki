@@ -1,11 +1,18 @@
 **MultiBit keys file format**
 
+
 multiBit.keys,1                              < Magic text and version number of key file format
+
 firstTransactionDate, yyyy-MMM-dd HH:mm:ss   < Time of first transaction (used in replaying the block chain)
-encrypted, false                             < For future incorporation of encrypted private keys.
+
+encrypted, false                             < For future incorporation of encrypted private keys
+
 <key to import 1>                            < Value of bitcoin key in dumpprivkey format
+
 <key to import 2>                            < Any number of keys can be listed
+
 <key to import 3>
+
 
 Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded.
 
