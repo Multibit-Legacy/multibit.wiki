@@ -36,9 +36,9 @@ This is the format of the MultiBit private keys file:
 
 **General Notes**
 
-Initially private keys are output in clear text to an output file. Produce an encrypted version when encryption routine well defined)
+Initially private keys are output in clear text to an output file. Produce an encrypted version when encryption routine well defined.
 
-Strongly suggest the user puts them directly onto a USB/ Truecrypt volume
+Strongly suggest the user puts them directly onto a USB/ Truecrypt volume.
 
 This specifies a flat file mainly because of MultiBitMerchant support (which can add thousands of keys to a wallet - the address bucket).   It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with smaller numbers of keys.
 
