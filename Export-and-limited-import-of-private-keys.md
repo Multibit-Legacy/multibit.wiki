@@ -1,4 +1,5 @@
 **MultiBit private keys file format, version 1**
+
 This is the format of the MultiBit private keys file:
 
 > multiBit.keys,1                              
