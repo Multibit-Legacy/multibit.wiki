@@ -44,4 +44,7 @@ This specifies a flat file mainly because of MultiBitMerchant support (which can
 
 We currently need a 'wallet creation date' or 'earliest transaction date' so that we can replay the blocks like with 'reset blockchain and transactions' to resurrect a wallet.   This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
 
+Have a default private key file name suggested to the user of <name of wallet file>'.key' . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
+
+
 Other private key formats that are around and would be worth being able to import:  Sipa, Hex,
