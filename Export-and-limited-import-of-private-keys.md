@@ -10,7 +10,7 @@ This is the proposed format of the MultiBit private key file formulated after di
 
 \<Base58 encoded private key\>[\<any number of whitespace characters\>[\<key createdAt in UTC format\>]] 
 
-4) The Base58 encoded private keys are the same format as produced by the Satoshi client dumpprivkey utility. The bitcoinj class DumpedPrivateKey can be used to produce and parse these. 
+4) The Base58 encoded private keys are the same format as produced by the Satoshi client/ sipa dumpprivkey utility. The bitcoinj class DumpedPrivateKey can be used to produce and parse these. 
 
 5) Any number of keys may be included in the key file, one per line.
 
