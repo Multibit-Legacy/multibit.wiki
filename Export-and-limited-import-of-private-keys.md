@@ -1,28 +1,17 @@
-**MultiBit private key file format, version 1**
+**MultiBit private key file format**
 
-This is the format of the MultiBit private key file:
+This is the proposed format of the MultiBit private key file:
 
-> multiBit.key,1                              
-
-> firstTransactionDate,yyyy-MMM-dd HH:mm:ss   
-
-> encrypted,false                             
-
-> key to import 1  
-
-> key to import 2
->                            
-> key to import 3
-
-> ...
-
-> key to import n
-
-
+1) Text file, ASCII encoded. 
+2) One key per line (empty lines and lines starting with '#' being ignored).
+3) Format of keys:
+\<base58 encoded private key\>[\<any number of whitespace\>[\<key createdAt in UTC format\>]] 
+4) Any number of keys may be included in the key file, one per line.
+5) If createdAt is missing this means it is unknown.
 
 
 **Notes on file format**
-
+ Blockchain has to most likely to be rewound back to the Genesis in this case. 
 1) First line contains: Magic text to identify the file and the version number of the key file format. Current version number is "1".
 
 2) Second line contains: Date and time of the first transaction for the private keys given. This is used in replaying the block chain after private key import.  It is UTC time but without the 'T' just before the time part.
