@@ -1,26 +1,36 @@
 **MultiBit keys file format**
 
 
-> > multiBit.keys,1                              < Magic text and version number of key file format
+multiBit.keys,1                              
 
-> > firstTransactionDate, yyyy-MMM-dd HH:mm:ss   < Time of first transaction (used in replaying the block chain)
+firstTransactionDate, yyyy-MMM-dd HH:mm:ss   
 
-> > encrypted, false                             < For future incorporation of encrypted private keys
+encrypted, false                             
 
-> > <key to import 1>                            < Value of bitcoin key in dumpprivkey format
+<key to import 1>                            
 
-> > <key to import 2>                            < Any number of keys can be listed
-
+<key to import 2> 
+                           
 > > <key to import 3>
 
 
-Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded.
+**Notes on file format**
+
+1) Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded.
+
+2) First line contains magic text and version number of key file format.
+
+3) Time of first transaction isused in replaying the block chain after private key import.
+
+4) 'encrypted' property is for future incorporation of encrypted private keys once a bitcoinj-wide standard for encrypted private keys is decided.
+
+5) Any number of private keys can be listed.
 
 
-**Notes**
+**General Notes**
 
-Private keys are output in clear text to an output file. 
-(Produce an encrypted version when encryption routine well defined)
+Initially private keys are output in clear text to an output file. Produce an encrypted version when encryption routine well defined)
+
 Strongly suggest the user puts them directly onto a USB/ Truecrypt volume
 
 This specifies a flat file mainly because of MultiBitMerchant support (which can add thousands of keys to a wallet - the address bucket).   It would be good to option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with smaller numbers of keys.
