@@ -8,15 +8,15 @@ This is the format of the MultiBit private keys file:
 
 > encrypted, false                             
 
-> "key to import 1"  
+> key to import 1  
 
-> "key to import 2"
+> key to import 2
 >                            
-> "key to import 3"
+> key to import 3
 
 > ...
 
-> "key to import n"
+> key to import n
 
 
 
