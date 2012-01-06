@@ -16,7 +16,7 @@ This is the proposed format of the MultiBit private key file formulated after di
 
 6) If createdAt is missing this means the date of key creation is unknown. In this case the blockchain has to most likely to be rewound back to the Genesis block or a site like blockexplorer.com is queried to determine the date of the earliest transaction for the imported key and that date is used.
 
-7) UTC format is specified by RFC 3339/ISO 8601 e.g:  2012-01-06T16:42:00Z . (See http://www.w3.org/TR/NOTE-datetime)
+7) UTC format is specified by RFC 3339/ISO 8601 e.g:  2011-12-31T16:42:00Z . (See http://www.w3.org/TR/NOTE-datetime)
  
 **Development Notes**
 
