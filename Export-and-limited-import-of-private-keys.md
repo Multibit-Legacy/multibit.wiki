@@ -1,4 +1,4 @@
-**MultiBit keys file format**
+**MultiBit keys file format, version 1**
 This is the format of the MultiBit keys file:
 
 > multiBit.keys,1                              
@@ -22,9 +22,9 @@ This is the format of the MultiBit keys file:
 
 **Notes on file format**
 
-1) Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded.
+1) Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded. In bitcoinj they will be produced and parsed by the class DumpedPrivateKey.
 
-2) First line contains magic text and version number of key file format.
+2) First line contains magic text and version number of key file format. Current version number is "1".
 
 3) Time of first transaction isused in replaying the block chain after private key import.
 
