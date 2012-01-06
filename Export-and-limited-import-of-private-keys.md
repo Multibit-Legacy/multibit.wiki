@@ -40,9 +40,9 @@ Initially private keys are output in clear text to an output file. Produce an en
 
 Strongly suggest the user puts them directly onto a USB/ Truecrypt volume.
 
-This specifies a flat file mainly because of MultiBitMerchant support (which can add thousands of keys to a wallet - the address bucket).   It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with smaller numbers of keys.
+This specifies a flat file mainly because of MultiBitMerchant support (which can add thousands of keys to a wallet - the address bucket).   It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with smaller numbers of keys.   Freemoney suggested adding the 'firstTransactionDate' to the QR code / key swatch to enable automatic update of a MultiBit wallet.
 
-We currently need a 'wallet creation date' or 'earliest transaction date' so that we can replay the blocks like with 'reset blockchain and transactions' to resurrect a wallet.   This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
+We currently need a 'first transaction date' so that we can replay the blocks in a similar manner to 'reset blockchain and transactions' to resurrect a wallet.   This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
 
 Have a default private key file name suggested to the user of "name of wallet file.key" . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
 
