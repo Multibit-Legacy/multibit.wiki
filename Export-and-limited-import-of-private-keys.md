@@ -25,7 +25,7 @@ This is the format of the MultiBit private key file:
 
 1) First line contains: Magic text to identify the file and the version number of the key file format. Current version number is "1".
 
-2) Second line contains: Time of first transaction is used in replaying the block chain after private key import.  It is UTC time but without the 'T' just before the time part.
+2) Second line contains: Date and time of the first transaction for the private keys given. This is used in replaying the block chain after private key import.  It is UTC time but without the 'T' just before the time part.
 
 3) Third Line contains: The 'encrypted' property is for future incorporation of encrypted private keys once a bitcoinj-wide standard for encrypted private keys is decided.
 
@@ -47,4 +47,4 @@ We currently need a 'wallet creation date' or 'earliest transaction date' so tha
 Have a default private key file name suggested to the user of <name of wallet file>'.key' . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
 
 
-Other private key formats that are around and would be worth being able to import:  Sipa, Hex,
+Other private key formats that are around and would be worth being able parse on import:  Sipa, Hex,
