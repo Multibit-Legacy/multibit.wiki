@@ -7,11 +7,16 @@ firstTransactionDate, yyyy-MMM-dd HH:mm:ss
 
 encrypted, false                             
 
-<key to import 1>                            
+"key to import 1"  
 
-<key to import 2> 
+"key to import 2"
                            
-> > <key to import 3>
+"key to import 3"
+
+...
+
+"key to import n"
+
 
 
 **Notes on file format**
