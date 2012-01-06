@@ -4,9 +4,9 @@ This is the format of the MultiBit private key file:
 
 > multiBit.key,1                              
 
-> firstTransactionDate, yyyy-MMM-dd HH:mm:ss   
+> firstTransactionDate,yyyy-MMM-dd HH:mm:ss   
 
-> encrypted, false                             
+> encrypted,false                             
 
 > key to import 1  
 
