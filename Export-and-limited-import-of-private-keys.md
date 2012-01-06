@@ -23,13 +23,13 @@ This is the format of the MultiBit private keys file:
 
 **Notes on file format**
 
-1) Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded. In bitcoinj they will be produced and parsed by the class DumpedPrivateKey.
+1) First line contains: Magic text to identify the file and the version number of the key file format. Current version number is "1".
 
-2) First line contains magic text to identify the file and the version number of the key file format. Current version number is "1".
+2) Second line contains: Time of first transaction is used in replaying the block chain after private key import.  It is UTC time but without the 'T' just before the time part.
 
-3) Time of first transaction is used in replaying the block chain after private key import.  It is UTC time but without the 'T' just before the time part.
+3) Third Line contains: The 'encrypted' property is for future incorporation of encrypted private keys once a bitcoinj-wide standard for encrypted private keys is decided.
 
-4) The 'encrypted' property is for future incorporation of encrypted private keys once a bitcoinj-wide standard for encrypted private keys is decided.
+4) Keys are in the same format as the Satoshi client dumpprivkey output i.e. Base58 encoded. In bitcoinj they will be produced and parsed by the class DumpedPrivateKey.
 
 5) Any number of private keys can be listed.
 
