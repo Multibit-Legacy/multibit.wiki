@@ -28,7 +28,7 @@ This is the format of the MultiBit keys file:
 
 3) Time of first transaction is used in replaying the block chain after private key import.  It is UTC time but without the 'T' just before the time part.
 
-4) The'encrypted' property is for future incorporation of encrypted private keys once a bitcoinj-wide standard for encrypted private keys is decided.
+4) The 'encrypted' property is for future incorporation of encrypted private keys once a bitcoinj-wide standard for encrypted private keys is decided.
 
 5) Any number of private keys can be listed.
 
