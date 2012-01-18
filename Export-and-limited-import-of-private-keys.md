@@ -14,7 +14,7 @@ This is the proposed format of the MultiBit private key file formulated after di
 
 5) Any number of keys may be included in the key file, one per line.
 
-6) If createdAt is missing this means the date of key creation is unknown. In this case the blockchain has to most likely to be rewound back to the Genesis block or a site like blockexplorer.com is queried to determine the date of the earliest transaction for the imported key and that date is used.
+6) If createdAt is missing this means the date of key creation is unknown or the bitcoin address corresponding to the private key has never appeared on the blockchain. In this case the blockchain has to most likely to be rewound back to the Genesis block or a site like blockexplorer.com is queried to determine the date of the earliest transaction for the imported key and that date is used.
 
 7) UTC format is specified by RFC 3339/ISO 8601 e.g:  2011-12-31T16:42:00 . (See http://www.w3.org/TR/NOTE-datetime).   Note that no timezone field is added to the datetime.
  
