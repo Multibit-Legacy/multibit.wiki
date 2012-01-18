@@ -16,8 +16,8 @@ This is the proposed format of the MultiBit private key file formulated after di
 
 6) If createdAt is missing this means the date of key creation is unknown or the bitcoin address corresponding to the private key has never appeared on the blockchain. In this case the blockchain has to most likely to be rewound back to the Genesis block or a site like blockexplorer.com is queried to determine the date of the earliest transaction for the imported key and that date is used.
 
-7) UTC format is specified by RFC 3339/ISO 8601 e.g:  2011-12-31T16:42:00 . (See http://www.w3.org/TR/NOTE-datetime).   Note that no timezone field is added to the datetime.
- 
+7) UTC format is specified by RFC 3339/ISO 8601 e.g:  2011-12-31T16:42:00Z . (See http://www.w3.org/TR/NOTE-datetime).   Note that the timezone of "Z" to indicate UTC is required.   (If this is not present according to ISO 8601 it means 'use the local time of the computer'.   This is a bad idea for a data exchange format.)
+
 **Development Notes**
 
 1) It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with small numbers of keys.   Freemoney suggested adding the 'createdAt' to the QR code / key swatch to enable automatic update of a MultiBit wallet.
