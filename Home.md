@@ -1,4 +1,10 @@
-## Proposed Feature list for MultiBit 0.3.x.
+## Feature list for MultiBit 0.4.x.
+
+MultiBit 0.4.x is the next next version of MultiBit.  Ideas for inclusion are:
+
+* [Auto update](https://github.com/jim618/multibit/issues/12)
+
+## Feature list for MultiBit 0.3.x.
 
 MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2012Q1.   The proposed feature list is:
 
