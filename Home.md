@@ -6,6 +6,9 @@ MultiBit 0.4.x is the next next version of MultiBit.  Ideas for inclusion are:
 
 * Add email support
 
+* Add option into installer to have "Normal" and "Portable" installs. (Would also need a similar checkbox in 'Preferences' for Macs as they do not have an installer.
+
+
 ## Feature list for MultiBit 0.3.x.
 
 MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2012Q1.   The proposed feature list is:
