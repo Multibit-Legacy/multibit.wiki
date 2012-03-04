@@ -19,11 +19,18 @@ This is the proposed format of the MultiBit private key file formulated after di
 7) UTC format is specified by RFC 3339/ISO 8601 e.g:  2011-12-31T16:42:00Z . (See http://www.w3.org/TR/NOTE-datetime).   Note that the timezone of "Z" to indicate UTC is required.   (If this is not present according to ISO 8601 it means 'use the local time of the computer'.   This is a bad idea for a data exchange format.)
 
 **Development Notes**
+1) We currently need a 'createdAt' / 'first transaction date' so that we can replay the blocks in a similar manner to 'reset blockchain and transactions' to resurrect a wallet.  (See: https://github.com/jim618/multibit/blob/master/src/main/java/org/multibit/action/ResetTransactionsSubmitAction.java ). This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
 
-1) It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with small numbers of keys.   Freemoney suggested adding the 'createdAt' to the QR code / key swatch to enable automatic update of a MultiBit wallet.
+2) When saving the private key file have the default file name suggested to the user of "name of wallet file"."key" . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
 
-2) We currently need a 'createdAt' / 'first transaction date' so that we can replay the blocks in a similar manner to 'reset blockchain and transactions' to resurrect a wallet.  (See: https://github.com/jim618/multibit/blob/master/src/main/java/org/multibit/action/ResetTransactionsSubmitAction.java ). This is in a human readable form to enable people to hand craft these files if they want to import their own private keys.
+3) Encryption will be of the whole private key file.  This will use AES256 with a common standardized  Password-Based Key Derivation Function. For maximum compatibility I have used the same encryption methodology as in OpenSSL so you can also encrypt and decrypt the files using the command line utility 'openssl'.
 
-3) When saving the private key file have the default file name suggested to the user of "name of wallet file"."key" . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
+4) It would be a good option to be able to print out QR codes of the keys similar to bitaddress.org for wallets with small numbers of keys.   Freemoney suggested adding the 'createdAt' to the QR code / key swatch to enable automatic update of a MultiBit wallet.
 
-4) Encryption will be of the whole private key file.  This will use AES256 with a common standardized  Password-Based Key Derivation Function that has implementations in other languages as well.
+
+To decrypt a MultiBit private key export file use:
+openssl enc -d -p -aes-256-cbc -a -in <ciphertext file> -out <plaintext file> -pass pass:<password>
+
+To encrypt a plaintext MultiBit private key export file use:
+openssl enc -p -aes-256-cbc -a -in <plaintext file> -out <ciphertext file> -pass pass:<password>
+
