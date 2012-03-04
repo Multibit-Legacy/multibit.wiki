@@ -1,6 +1,6 @@
 **MultiBit private key file format**
 
-This is the proposed format of the MultiBit private key file formulated after discussion with Andreas Schildbach on the bitcoinj mailing list.
+This is the format of the MultiBit private key file formulated after discussion with Andreas Schildbach on the bitcoinj mailing list.
 
 1) Keys are saved in an ASCII encoded text file.
 
@@ -24,7 +24,7 @@ This is the proposed format of the MultiBit private key file formulated after di
 
 2) When saving the private key file have the default file name suggested to the user of "name of wallet file"."key" . E.g. if the wallet is called 'multibit.wallet' suggest a key file name of 'multibit.key'.
 
-3) Encryption will be of the whole private key file.  This will use AES256 with a common standardized  Password-Based Key Derivation Function. For maximum compatibility I have used the same encryption methodology as in OpenSSL so you can also encrypt and decrypt the files using the command line utility 'openssl'.
+3) The whole private key file is encrypted.  This uses AES256 with a common standardized  Password-Based Key Derivation Function. For maximum compatibility I have used the same encryption methodology as in OpenSSL so you can also encrypt and decrypt the files using the command line utility 'openssl'.
 
 To decrypt a MultiBit private key export file use:
 openssl enc -d -p -aes-256-cbc -a -in <ciphertext file> -out <plaintext file> -pass pass:<password>
