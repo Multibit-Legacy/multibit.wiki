@@ -27,10 +27,12 @@ This is the format of the MultiBit private key file formulated after discussion 
 3) The whole private key file is encrypted.  This uses AES256 with a common standardized  Password-Based Key Derivation Function. For maximum compatibility I have used the same encryption methodology as in OpenSSL so you can also encrypt and decrypt the files using the command line utility 'openssl'.
 
 To decrypt a MultiBit private key export file use:
+
 openssl enc -d -p -aes-256-cbc -a -in \<ciphertext file\> -out \<plaintext file\> -pass pass:\<password\>
 
 
 To encrypt a plaintext MultiBit private key export file use:
+
 openssl enc -p -aes-256-cbc -a -in \<plaintext file\> -out \<ciphertext file\> -pass pass:\<password\>
 
 
