@@ -32,6 +32,6 @@ You will have to make the bat/sh file executable with chmod +x or the windows eq
 
 Run the start up script.
 MultiBitShell then starts up. It loads up the multibit.properties (in the same manner as the MultiBit UI) and loads up all the wallets, starts synchronizing etc.
-You can type ahead but it gets a bit confusing. I find it easiest to wait for the "MB>" prompt appears.
+You can type ahead but it gets a bit confusing. I find it easiest to wait until the "MB>" prompt appears.
 To see the help file, type "help".
 
