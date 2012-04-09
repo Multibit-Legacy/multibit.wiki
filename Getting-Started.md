@@ -10,7 +10,7 @@ As MultiBitShell is still a work in progress it is only available form the conti
 
 
 **2) Copy code to your MultiBit installation**
-Copy the multibit-shell-exe.jar to the directory where you have MultiBit installed. (You might want to set up a dedicated install of MultiBit specifically for experimenting with the shell.
+Copy the multibit-shell-exe.jar to the directory where you have MultiBit installed. (You might want to set up a dedicated install of MultiBit specifically for experimenting with the shell).
 This has to be the same directory where multibit.exe or multibit.jar is stored. 
 Note on a Mac it is INSIDE the MultiBit-x.app package. Right click on the package and do 'Show package contents' to navigate inside.
 
