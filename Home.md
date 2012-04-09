@@ -1,3 +1,6 @@
+* [MultiBitShell](wiki/MultiBitShell)
+
+
 ## Proposed feature list for MultiBit 0.4.x.
 
 MultiBit 0.4.x is the next next version of MultiBit.  Ideas for inclusion are:
