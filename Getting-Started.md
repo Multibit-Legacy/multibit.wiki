@@ -17,6 +17,7 @@ Note on a Mac it is INSIDE the MultiBit-x.app package. Right click on the packag
 
 **3) Copy in a start up file**
 To make it more convenient to start up there is a bat and sh file to start it up available at:
+
 [Start up batch files](https://github.com/jim618/multibit/tree/v0.3/src/main/resources/bin)
 
 Copy the appropriate file for your operating system to the same directory as multibit-shell-exe.jar
