@@ -16,9 +16,9 @@ MultiBit 0.4.x is the next next version of MultiBit.  Ideas for inclusion are:
 
 MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2012Q1.   The proposed feature list is:
 
-* [Refresh User Interface](https://docs.google.com/document/d/1eJ-vKf6yc5tLuvzKPJDiSwKzHophVYXH0rPfhpIUzq8/edit?hl=en_GB)
+* Done. [Refresh User Interface](https://docs.google.com/document/d/1eJ-vKf6yc5tLuvzKPJDiSwKzHophVYXH0rPfhpIUzq8/edit?hl=en_GB)
 
-* [Increase language coverage](wiki/Languages)
+* Done. [Increase language coverage](wiki/Languages)
 
 * Done. [Provide protocol links so that you can click a link and get MultiBit to open](wiki/Bitcoin URI binding)
 
@@ -36,14 +36,14 @@ MultiBit 0.3.x is the next major version of MultiBit that will be worked on in 2
 
 MultiBit 0.2.x is the current version of MultiBit (as of end December 2011) and has the following features:
 
-* [Support for multiple wallets](wiki/Supporting multiple wallets).
+* Done. [Support for multiple wallets](wiki/Supporting multiple wallets).
 
-* [Installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
+* Done. [Installers for Windows, Linux and an application bundle for Mac](wiki/Installers).
 
-* [Improved cut and paste](wiki/Improved cut and paste).
+* Done. [Improved cut and paste](wiki/Improved cut and paste).
 
-* [Increased number of languages](wiki/Language support).
+* Done. [Increased number of languages](wiki/Language support).
 
-* [Technical/ build improvements](wiki/The MultiBit build).
+* Done. [Technical/ build improvements](wiki/The MultiBit build).
 
 
