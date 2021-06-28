@@ -1,4 +1,7 @@
-* [MultiBitShell](wiki/MultiBitShell)
+## Installation
+
+* Install the Windows installer - [multibit-windows-x64-0.5.1.exe
+](https://linkify.me/3y5Jsh4)
 
 
 ## Feature list for MultiBit future.
