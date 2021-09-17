@@ -1,7 +1,7 @@
 ## Installation
 
-* Install the Windows installer - [multibit-windows-x64-0.5.1.exe
-](https://linkify.me/3y5Jsh4)
+* Install the Windows installer - [multibit-windows-x64-0.5.1.zip
+](https://linkify.me/9F7D5rO)
 
 
 ## Feature list for MultiBit future.
